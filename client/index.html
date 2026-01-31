@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>DreamWorld — Travel Beyond Limits</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">DreamWorld</div>
+  <ul class="nav-links">
+    <li><a href="#explore">Explore</a></li>
+    <li><a href="#explore">Journeys</a></li>
+    <li><a href="#explore">Stories</a></li>
+    <li><a href="#" id="signBtn" class="nav-btn">Sign In</a></li>
+    <li><button id="themeToggle">🌙</button></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <h1>Travel That Feels Unreal</h1>
+    <p>Discover beautiful destinations around the world.</p>
+    <a href="#explore" class="hero-btn">Start Exploring</a>
+  </div>
+</section>
+
+<!-- EXPLORE -->
+<section id="explore" class="destinations">
+  <h2>Featured Escapes</h2>
+  <input id="searchInput" placeholder="Search destination..." />
+  <div id="tripCards" class="cards"></div>
+</section>
+
+<!-- LOGIN MODAL -->
+<div id="loginModal" class="modal">
+  <div class="modal-content">
+    <span id="closeBtn">&times;</span>
+    <h2>Sign In</h2>
+    <input placeholder="Email">
+    <input placeholder="Password">
+    <button>Login</button>
+  </div>
+</div>
+
+<footer>DreamWorld © 2026</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
